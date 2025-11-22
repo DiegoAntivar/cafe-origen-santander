@@ -1,0 +1,500 @@
+/* Fuentes Premium: Playfair Display (serif elegante) + Source Sans 3 (sans-serif moderna) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+/* Paleta de Colores tipo Juan Valdez - Tonos Tierra y Café */
+:root {
+    /* Colores principales */
+    --coffee-dark: #2C1810;        /* Café tostado oscuro - Para textos principales y headers */
+    --coffee-medium: #5D4037;      /* Café medio - Para títulos y acentos */
+    --coffee-light: #8D6E63;       /* Café claro - Para subtítulos */
+    
+    /* Tonos tierra y naturales */
+    --cream: #F5E6D3;              /* Crema café con leche - Fondos suaves */
+    --beige: #EFE4D7;              /* Beige arena - Fondos alternativos */
+    --warm-white: #FAF8F5;         /* Blanco cálido - Fondos principales */
+    
+    /* Verde natural (acento) */
+    --green-accent: #4A7C59;       /* Verde naturaleza - Para CTAs y acentos */
+    --green-light: #6B9B7C;        /* Verde claro - Hover states */
+    
+    /* Grises cálidos */
+    --text-primary: #2C1810;       /* Texto principal */
+    --text-secondary: #5D4037;     /* Texto secundario */
+    --text-muted: #8D6E63;         /* Texto suave */
+    
+    /* Sombras suaves */
+    --shadow-sm: 0 2px 8px rgba(44, 24, 16, 0.08);
+    --shadow-md: 0 4px 16px rgba(44, 24, 16, 0.12);
+    --shadow-lg: 0 8px 24px rgba(44, 24, 16, 0.16);
+    --shadow-hover: 0 12px 32px rgba(44, 24, 16, 0.2);
+    
+    /* Espaciado consistente */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+    
+    /* Bordes redondeados */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    
+    /* Transiciones suaves */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* Tipografía base */
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    color: var(--text-primary);
+    background-color: var(--warm-white);
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Jerarquía tipográfica elegante */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: var(--coffee-dark);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-md);
+}
+
+h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+h3 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+}
+
+p {
+    font-size: 1.0625rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Hero Banner Premium */
+#hero-banner {
+    min-height: 80vh;
+    background-color: var(--cream);
+    position: relative;
+}
+
+/* Tarjetas de Producto Premium con Estética Juan Valdez */
+.card {
+    border: none;
+    background-color: white;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-8px);
+}
+
+.card-img-top {
+    height: 280px;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: var(--spacing-md);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--coffee-dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-text {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+/* Badge/Etiquetas en cards */
+.card .badge {
+    background-color: var(--green-accent);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    font-size: 0.8125rem;
+    letter-spacing: 0.02em;
+}
+
+/* Formulario de Contacto Premium */
+#formulario-contacto {
+    max-width: 800px;
+    margin: var(--spacing-xl) auto;
+    padding: var(--spacing-lg);
+    background: white;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(141, 110, 99, 0.1);
+}
+
+#formulario-contacto .form-label {
+    font-weight: 600;
+    color: var(--coffee-medium);
+    margin-bottom: var(--spacing-xs);
+}
+
+#formulario-contacto .form-control {
+    border: 2px solid var(--beige);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+    transition: all var(--transition-fast);
+    font-size: 1rem;
+}
+
+#formulario-contacto .form-control:focus {
+    border-color: var(--green-accent);
+    box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.1);
+    outline: none;
+}
+
+#formulario-contacto .btn {
+    background-color: var(--green-accent);
+    color: white;
+    border: none;
+    padding: 0.875rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-normal);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#formulario-contacto .btn:hover {
+    background-color: var(--green-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* 1. Maquetación con CSS Grid */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.galeria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    aspect-ratio: 1 / 1;
+    transition: all var(--transition-normal);
+}
+
+.galeria-item:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.galeria-item > a {
+    display: block;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+/* 2. Estilos de las imágenes y videos */
+.galeria-item img,
+.galeria-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* 3. Requisito de Pseudoelementos ::before y ::after */
+
+/* ::before creará un overlay oscuro sobre el ítem */
+.galeria-item::before {
+    content: ''; /* Obligatorio para que se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay oscuro */
+    opacity: 0; /* Oculto por defecto */
+    transition: opacity 0.4s ease;
+    z-index: 1;
+    pointer-events: none; /* Permite hacer clic a través del overlay */
+}
+
+/* ::after creará un ícono (ej. una lupa) en el centro */
+.galeria-item::after {
+    content: '\f002'; /* Código de FontAwesome para "lupa" (search) */
+    font-family: 'Font Awesome 6 Free'; /* Font Awesome 6 */
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8); /* Centrado y un poco pequeño */
+    color: white;
+    font-size: 2.5rem;
+    opacity: 0; /* Oculto por defecto */
+    transition: all 0.4s ease;
+    z-index: 2;
+    pointer-events: none; /* Permite hacer clic a través del icono */
+}
+
+/* 4. Efectos Hover */
+.galeria-item:hover::before,
+.galeria-item:hover::after {
+    opacity: 1; /* Muestra el overlay y el ícono */
+}
+
+.galeria-item:hover img,
+.galeria-item:hover video {
+    transform: scale(1.1); /* Efecto de zoom a la imagen/video */
+}
+
+/* 5. Estilos para overlay de videos */
+.video-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.video-overlay i {
+    font-size: 4rem;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    opacity: 0.9;
+    transition: all 0.3s ease;
+}
+
+.galeria-item:hover .video-overlay i {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+#widget-clima {
+    max-width: 400px;
+    margin: var(--spacing-lg) auto;
+    background: linear-gradient(135deg, var(--cream) 0%, var(--beige) 100%);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(141, 110, 99, 0.15);
+}
+
+#widget-clima h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--coffee-dark);
+    font-size: 1.8rem;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+#widget-clima img {
+    /* Estilo para el ícono del clima */
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+#widget-clima .temperatura {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--coffee-dark);
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+#widget-clima .descripcion {
+    font-size: 1.1rem;
+    text-transform: capitalize; /* Pone la primera letra en mayúscula */
+    margin-top: -10px;
+}
+
+#hero-banner {
+    position: relative;
+    min-height: 80vh;
+    background-color: var(--cream);
+    overflow: hidden;
+}
+
+#hero-banner video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 0;
+}
+
+/* Estilos para la sección de Proceso */
+#nuestro-proceso .proceso-icono i {
+    color: var(--coffee-medium);
+    transition: transform var(--transition-normal);
+    font-size: 3rem;
+}
+
+#nuestro-proceso .col-md-4:hover .proceso-icono i {
+    transform: scale(1.15);
+    color: var(--green-accent);
+}
+
+/* Estilos para el CTA de Galería */
+#cta-galeria {
+    position: relative;
+    background-image: url('../img/gallery-landscape.png'); /* Usamos una de tus imágenes de galería */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efecto Parallax */
+}
+
+/* Overlay oscuro para legibilidad */
+#cta-galeria::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* Contenido del CTA (encima del overlay) */
+#cta-galeria .cta-content {
+    position: relative;
+    z-index: 2;
+}
+
+#cta-galeria .btn-light {
+    font-weight: 600;
+    color: var(--coffee-dark);
+    background-color: white;
+    padding: 0.875rem 2rem;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-normal);
+    border: 2px solid transparent;
+}
+
+#cta-galeria .btn-light:hover {
+    background-color: var(--green-accent);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Navbar Premium */
+.navbar {
+    background-color: white !important;
+    box-shadow: var(--shadow-sm);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--coffee-dark) !important;
+    letter-spacing: -0.02em;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--coffee-medium) !important;
+    transition: color var(--transition-fast);
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--green-accent) !important;
+}
+
+/* Botones globales premium */
+.btn-primary {
+    background-color: var(--green-accent);
+    border: none;
+    padding: 0.75rem 1.75rem;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-normal);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.9375rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--green-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Secciones con espaciado premium */
+section {
+    padding: var(--spacing-xl) 0;
+}
+
+/* Footer elegante */
+footer {
+    background-color: var(--coffee-dark);
+    color: var(--cream);
+    padding: var(--spacing-lg) 0;
+}
+
+footer h5 {
+    color: white;
+    font-size: 1.125rem;
+}
+
+footer a {
+    color: var(--cream);
+    transition: color var(--transition-fast);
+}
+
+footer a:hover {
+    color: var(--green-light);
+}

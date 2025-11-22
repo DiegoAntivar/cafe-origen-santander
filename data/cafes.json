@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Geisha Lavado",
+        "perfil": "Floral, Cítrico, Jazmín",
+        "precio": 45000,
+        "imagen": "img/product-geisha.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Bourbon Rosado",
+        "perfil": "Frutos Rojos, Dulce, Caramelo",
+        "precio": 38000,
+        "imagen": "img/product-bourbon.png"
+    },
+    {
+        "id": 3,
+        "nombre": "Caturra Honey",
+        "perfil": "Miel, Panela, Frutos Amarillos",
+        "precio": 32000,
+        "imagen": "img/product-generic-bag.png"
+    }
+]
